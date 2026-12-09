@@ -578,6 +578,23 @@
   orcid:
   github: 
 
+- name: Mufitha Majeed
+  role: student
+  position: PhD student
+  active:
+    from: 2026
+  groups:
+    - FM
+  interests:
+    - Automated Reasoning
+    - Artificial Intelligence
+  image: /images/members/user.png
+  homepage:
+  scholar:
+  dblp:
+  orcid:
+  github:
+
 - name: Jana Popelová
   role: alumni
   dblp: 
