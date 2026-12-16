@@ -14514,6 +14514,18 @@ DBLP:journals/speech/DeorasMKC13:
   title: 'Approximate inference: A sampling based modeling technique to capture complex
     dependencies in a language model.'
   year: 2013
+DBLP:journals/systems/GuLWZ26:
+  authors: Qiqi Gu, Ying Liu, Junda Wu, Xuan Zhu
+  dblp: journals/systems/GuLWZ26
+  doi: https://doi.org/10.3390/SYSTEMS14080932
+  groups:
+  - FM
+  - main
+  link: https://doi.org/10.3390/SYSTEMS14080932
+  source: 'Syst. 14: (2026).'
+  title: 'How Stablecoins Reshape Interactions Within a Fragmented USD-Access System:
+    Evidence from a Time-Frequency TVP-VAR Connectedness Model.'
+  year: 2026
 DBLP:journals/tac/NageshraoLJB16:
   authors: "Subramanya Nageshrao, Gabriel A. D. Lopes, Dimitri Jeltsema, Robert Babu\u0161\
     ka"
